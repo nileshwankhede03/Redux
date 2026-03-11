@@ -1,5 +1,6 @@
 import { useDispatch, useSelector } from 'react-redux';
 import { decrement, increment } from './redux/slices/counterSlice';
+import Navbar from './components/Navbar';
 
 const App = () => {
   const num = useSelector((state) => state.counterstorewaliKey.kimmat); // read value
@@ -7,6 +8,7 @@ const App = () => {
 
   return (
     <div>
+      <Navbar />
       <h1>{num}</h1>
       <button
         onClick={() => {
